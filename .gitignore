@@ -1,4 +1,3 @@
-./checkpoint_0.pth
-./checkpoint_1.pth
-checkpoint_0.pth
-checkpoint_1.pth
+*.pth
+*.pt
+*.ckpt
