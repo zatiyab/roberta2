@@ -1,4 +1,1 @@
-*.pth
-*.pt
-*.ckpt
 .env
