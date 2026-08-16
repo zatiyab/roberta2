@@ -1,1 +1,8 @@
 .env
+chunks/
+best_roberta.pth
+training_history.pt
+english_tokenizer.vocab
+english_tokenizer.model
+corpus.txt
+
